@@ -7,7 +7,7 @@ A pure-stdlib Python program writes one funny line, spoken by a pillow
 defending itself for making its owner late, to `entry.txt` in
 `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 
-> Your Honor, I didn't make him late; I held his head hostage until he apologized for drooling on me, punching me flat, and calling me the problem.
+> Your Honor, I didn't make him late; I held his head hostage until he apologized for drooling on me, punching me flat, and flipping me for my cold side.
 
 ## Run
 

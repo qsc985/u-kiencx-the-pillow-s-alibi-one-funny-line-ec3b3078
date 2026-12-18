@@ -8,10 +8,11 @@ for making its owner late, to entry.txt in $MAKEFUN_OUTPUT_DIR
 import os
 
 # Courtroom framing ("Your Honor") makes the defense explicit; the
-# hostage twist plus the pillow's specific grudges carry the punchline.
+# hostage twist plus pillow-specific grudges — drool, punching flat,
+# and flipping for the cold side — carry the punchline to the end.
 LINE = (
     "Your Honor, I didn't make him late; I held his head hostage until he "
-    "apologized for drooling on me, punching me flat, and calling me the problem."
+    "apologized for drooling on me, punching me flat, and flipping me for my cold side."
 )
 
 
